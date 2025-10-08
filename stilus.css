@@ -1,0 +1,62 @@
+body {
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr;
+  grid-template-rows: 100px 50px 300px 50px;
+  gap: 10px;
+  grid-template-areas:
+    "h h h"
+    "n n n"
+    "as m m"
+    "f f f";
+}
+
+header {
+  grid-area: h;
+  background-color: rgb(0, 153, 255);
+  color: white;
+  text-align: center;
+  font-size: 50px;
+  border: 3px solid blue;
+  border-radius: 10px;
+}
+
+nav {
+  grid-area: n;
+  background-color: rgb(47, 84, 245);
+  color: white;
+  border: 3px solid blue;
+  border-radius: 10px;
+}
+
+article {
+  grid-area: m;
+  background-color: rgb(0, 153, 255);
+  border: 3px solid blue;
+  border-radius: 10px;
+}
+
+aside {
+  grid-area: as;
+  background-color: rgb(0, 153, 255);
+  width: 296px;
+  border: 3px solid blue;
+  border-radius: 10px;
+}
+
+footer {
+  grid-area: f;
+  background-color: rgb(0, 153, 255);
+  color: white;
+  text-align: center;
+  border: 3px solid blue;
+  border-radius: 10px;
+}
+
+a {
+  color: white;
+  text-decoration: none;
+}
+
+img {
+  width: 295px;
+}
